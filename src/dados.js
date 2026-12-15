@@ -9,11 +9,13 @@ export const WHATSAPP_DEMO = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIC
 export const WHATSAPP_SIMPLES = `https://wa.me/${WHATSAPP_NUMERO}`;
 
 export const linksMenu = [
+  { href: "#clientes", texto: "Clientes" },
   { href: "#para-quem", texto: "Para quem é" },
   { href: "#recursos", texto: "O que faz" },
   { href: "#fi", texto: "F&I" },
+  { href: "#agente-ia", texto: "Agente de IA" },
   { href: "#como-funciona", texto: "Como funciona" },
-  { href: "#clientes", texto: "Clientes" },
+  { href: "#contato", texto: "Contato" },
 ];
 
 // Lojas clientes (dos posts @aucta_ "Quem vende mais já usa o Aucta CRM")

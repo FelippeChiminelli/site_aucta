@@ -38,9 +38,15 @@
   .marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gelo);font-weight:700;font-size:20px;letter-spacing:-.01em}
   .marca svg{width:34px;height:34px}
   .marca span b{color:var(--laranja);font-weight:500}
-  .nav-links{display:flex;gap:32px;list-style:none}
-  .nav-links a{color:var(--texto-escuro-sec);text-decoration:none;font-size:15px;font-weight:500;transition:color .2s}
-  .nav-links a:hover{color:#fff}
+  .nav-links{display:flex;gap:24px;list-style:none}
+  .nav-links a{position:relative;display:block;padding:8px 0;color:var(--texto-escuro-sec);text-decoration:none;font-size:14.5px;font-weight:500;white-space:nowrap;transition:color .2s}
+  .nav-links a:hover,.nav-links a.ativo{color:#fff}
+  .nav-links a.ativo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--laranja)}
+  .nav-acoes{display:flex;align-items:center;gap:10px}
+  .menu-btn{display:none;width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:transparent;color:var(--gelo);cursor:pointer;align-items:center;justify-content:center}
+  .menu-btn:hover{border-color:var(--laranja)}
+  .menu-btn svg{width:22px;height:22px}
+  .menu-painel{display:none}
   .nav .btn{min-height:44px;padding:0 20px;font-size:15px}
 
   /* Hero */
@@ -274,6 +280,16 @@
   .revela{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
   .revela.visivel{opacity:1;transform:none}
 
+  @media (max-width:1099px){
+    .nav-links{display:none}
+    .menu-btn{display:inline-flex}
+    .menu-painel{display:block;position:absolute;top:72px;left:0;right:0;background:var(--preto);border-bottom:1px solid var(--borda-escura);box-shadow:0 24px 40px -20px rgba(0,0,0,.6);padding:8px 0 16px;max-height:calc(100dvh - 72px);overflow-y:auto}
+    .menu-painel[hidden]{display:none}
+    .nav .menu-painel ul{display:block;height:auto;list-style:none}
+    .menu-painel a{display:flex;align-items:center;min-height:52px;color:var(--gelo);font-size:17px;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.06)}
+    .menu-painel li:last-child a{border-bottom:0}
+    .menu-painel a.ativo{color:var(--laranja)}
+  }
   @media (max-width:1024px){
     .hero .container,.final .container{grid-template-columns:1fr}
     .hero-visual{margin:0 auto}

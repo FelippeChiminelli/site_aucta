@@ -24,7 +24,7 @@ O site pronto fica na pasta `dist/`. Na hospedagem (Vercel, Netlify, Hostinger e
 
 - `src/dados.js`: textos, lista de lojas clientes, bancos do módulo F&I, números e o WhatsApp.
 - `src/components/`: uma parte do site por arquivo:
-  - `Cabecalho.jsx`: menu do topo
+  - `Cabecalho.jsx`: menu do topo, com um atalho para cada seção (lista em `linksMenu`, no `dados.js`) e menu de celular
   - `Hero.jsx`: abertura, com o painel comercial de exemplo (os números ficam em `painelExemplo`, no `dados.js`)
   - `Clientes.jsx`: faixa com as lojas clientes
   - `ParaQuem.jsx`: dono, gerente e vendedor
