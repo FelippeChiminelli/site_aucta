@@ -254,18 +254,14 @@
   /* CTA final */
   .final{background:var(--laranja);color:#fff;padding:110px 0;position:relative;overflow:hidden}
   .final .padrao{opacity:.08}
-  .final .container{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+  .final .container{position:relative}
   .final h2{font-size:clamp(36px,5vw,60px);margin:14px 0 18px}
   .final .rotulo{color:rgba(255,255,255,.85)}
   .final p{font-size:18px;max-width:40ch;color:rgba(255,255,255,.92)}
-  .final-card{background:var(--preto);color:var(--gelo);border-radius:22px;padding:34px;box-shadow:var(--sombra)}
-  .final-card h3{font-size:22px;margin-bottom:6px}
-  .final-card p{font-size:15px;color:var(--texto-escuro-sec);margin-bottom:22px}
-  .final-card ul{list-style:none;display:grid;gap:10px;margin-bottom:26px}
-  .final-card li{display:flex;gap:10px;font-size:15px}
-  .final-card li svg{width:20px;height:20px;color:var(--laranja);flex:none;margin-top:2px}
-  .final-card .btn{width:100%}
-  .final-card .tel{display:block;text-align:center;margin-top:14px;font-size:14px;color:var(--texto-escuro-sec)}
+  .final-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:34px}
+  .btn-escuro{background:var(--preto);color:#fff}
+  .btn-escuro:hover{background:#111}
+  .final-acoes .tel{font-size:15px;font-weight:500;color:rgba(255,255,255,.92)}
 
   footer{background:var(--preto-2);color:var(--texto-escuro-sec);padding:40px 0;font-size:14px}
   footer .container{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
@@ -324,6 +320,8 @@
   @media (max-width:420px){
     .numeros .container{grid-template-columns:1fr}
     .hero-ctas .btn{width:100%}
+    .final-acoes .btn{width:100%;line-height:1.3;text-align:center;padding:12px 20px}
+    .final-acoes .tel{width:100%;text-align:center}
     .agente-top{flex-wrap:wrap}
     .conectado{margin-left:50px}
     .agente-corpo{padding:16px}

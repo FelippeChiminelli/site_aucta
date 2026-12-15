@@ -92,12 +92,6 @@ export const numeros = [
   { valor: "43 mil", texto: "conversas acompanhadas pela IA" },
 ];
 
-export const beneficiosDemo = [
-  "Veja a IA atendendo um cliente de verdade",
-  "Entenda o rodízio e o relatório das 8h",
-  "Tire suas dúvidas com quem entende de loja",
-];
-
 // Módulo F&I: bancos e financeiras disponíveis na simulação dentro do CRM
 export const bancos = [
   "BBC", "Bradesco", "BV", "C6 Bank", "Carbank", "Creditas",

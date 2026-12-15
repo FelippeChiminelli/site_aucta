@@ -1,7 +1,6 @@
 import { Icon } from "./Icons.jsx";
 import { Marca } from "./Cabecalho.jsx";
 import {
-  beneficiosDemo,
   INSTAGRAM_URL,
   WHATSAPP_DEMO,
   WHATSAPP_EXIBICAO,
@@ -17,23 +16,13 @@ export function ChamadaFinal() {
           <span className="rotulo">E a sua loja?</span>
           <h2 id="final-titulo">Pare de perder cliente por demora no WhatsApp</h2>
           <p>Chama a gente e veja em poucos minutos como a Aucta funcionaria na sua loja.</p>
-        </div>
-        <div className="final-card">
-          <h3>Demonstração gratuita</h3>
-          <p>Direto no WhatsApp, sem compromisso.</p>
-          <ul>
-            {beneficiosDemo.map((b) => (
-              <li key={b}>
-                <Icon nome="i-check" />
-                {b}
-              </li>
-            ))}
-          </ul>
-          <a className="btn btn-primario" href={WHATSAPP_DEMO} target="_blank" rel="noopener">
-            <Icon nome="i-wpp" />
-            Quero ver a Aucta na minha loja
-          </a>
-          <span className="tel">ou ligue {WHATSAPP_EXIBICAO}</span>
+          <div className="final-acoes">
+            <a className="btn btn-escuro" href={WHATSAPP_DEMO} target="_blank" rel="noopener">
+              <Icon nome="i-wpp" />
+              Quero ver a Aucta na minha loja
+            </a>
+            <span className="tel">ou ligue {WHATSAPP_EXIBICAO}</span>
+          </div>
         </div>
       </div>
     </section>
