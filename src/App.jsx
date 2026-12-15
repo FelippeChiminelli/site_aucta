@@ -6,6 +6,7 @@ import Clientes from "./components/Clientes.jsx";
 import ParaQuem from "./components/ParaQuem.jsx";
 import Recursos from "./components/Recursos.jsx";
 import Financiamento from "./components/Financiamento.jsx";
+import AgenteIA from "./components/AgenteIA.jsx";
 import { ComoFunciona, Numeros } from "./components/ComoFunciona.jsx";
 import { ChamadaFinal, Rodape, BotaoFlutuante } from "./components/Contato.jsx";
 
@@ -64,6 +65,7 @@ export default function App() {
         <ParaQuem />
         <Recursos />
         <Financiamento />
+        <AgenteIA />
         <ComoFunciona />
         <Numeros />
         <ChamadaFinal />

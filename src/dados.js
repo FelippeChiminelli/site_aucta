@@ -107,3 +107,39 @@ export const beneficiosFI = [
   { destaque: "Sem trocar de sistema:", texto: "a simulação fica no CRM, junto do cliente." },
   { destaque: "Condição na hora:", texto: "o vendedor responde ainda na conversa." },
 ];
+
+// Seção "Seu agente de IA + Aucta" (exemplo ilustrativo, números fictícios)
+export const agenteIA = {
+  comparacao: [
+    {
+      quem: "Fala com o seu cliente",
+      icone: "i-wpp",
+      titulo: "IA de atendimento",
+      texto: "Responde no WhatsApp a qualquer hora, qualifica o lead e passa para o vendedor certo.",
+    },
+    {
+      quem: "Fala com você",
+      icone: "i-bot",
+      titulo: "Seu agente de IA + Aucta",
+      texto: "Lê os dados do CRM e ajuda a analisar o comercial: onde a loja está perdendo venda e o que fazer agora.",
+      destaque: true,
+    },
+  ],
+  perguntas: [
+    "Qual vendedor converte mais lead do Instagram?",
+    "Quais clientes pediram financiamento e sumiram?",
+    "Compare as vendas deste mês com o mês passado",
+    "Monte a pauta da reunião de segunda com o time",
+  ],
+  exemplo: {
+    pergunta: "Por que vendemos menos esta semana?",
+    fontes: ["leads", "funil", "vendedores", "F&I"],
+    resposta: "Chegaram 41 leads (12% a mais), mas a conversão caiu de 24% para 15%. Encontrei três motivos:",
+    achados: [
+      "9 leads do fim de semana ficaram sem resposta",
+      "6 deles estão com o Diego",
+      "4 clientes pediram financiamento e não receberam simulação",
+    ],
+    sugestao: "redistribuir os 9 leads hoje e mandar as 4 simulações ainda pela manhã.",
+  },
+};

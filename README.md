@@ -30,6 +30,7 @@ O site pronto fica na pasta `dist/`. Na hospedagem (Vercel, Netlify, Hostinger e
   - `ParaQuem.jsx`: dono, gerente e vendedor
   - `Recursos.jsx`: o que a Aucta faz
   - `Financiamento.jsx`: módulo F&I, com a simulação e os 12 bancos
+  - `AgenteIA.jsx`: integração da Aucta com o agente de IA do cliente (textos em `agenteIA`, no `dados.js`)
   - `ComoFunciona.jsx`: os 3 passos e os números
   - `Contato.jsx`: chamada final, rodapé e botão flutuante do celular
   - `Icons.jsx`: os ícones do site

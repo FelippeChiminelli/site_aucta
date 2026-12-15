@@ -194,6 +194,43 @@
   .bancos ul{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
   .bancos li{display:flex;align-items:center;justify-content:center;text-align:center;min-height:64px;padding:0 12px;border-radius:12px;background:var(--gelo);border:1px solid var(--borda-clara);font-weight:700;font-size:16px;color:var(--preto)}
 
+  /* Seu agente de IA + Aucta */
+  .agente-sec{background:var(--preto);color:var(--gelo);position:relative;overflow:hidden}
+  .agente-sec .brilho{position:absolute;inset:0;background:radial-gradient(560px 380px at 80% 70%,rgba(255,66,7,.18),transparent 70%);pointer-events:none}
+  .agente-sec .container{position:relative}
+  .agente-sec .cabeca{max-width:780px}
+  .agente-sec .cabeca p{color:var(--texto-escuro-sec)}
+  .agente-grade{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .duas-ias{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px}
+  .ia-card{background:var(--preto-2);border:1px solid var(--borda-escura);border-radius:var(--raio);padding:22px}
+  .ia-card.destaque{background:linear-gradient(160deg,#3a1a10 0%,var(--preto-2) 70%);border-color:rgba(255,66,7,.45)}
+  .ia-card .quem{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--texto-escuro-sec)}
+  .ia-card.destaque .quem{color:var(--laranja)}
+  .ia-card h3{font-size:18px;font-weight:700;margin:10px 0 6px;display:flex;align-items:center;gap:8px}
+  .ia-card h3 svg{width:20px;height:20px;color:var(--laranja);flex:none}
+  .ia-card p{font-size:14.5px;color:var(--texto-escuro-sec)}
+  .perguntas p{font-size:15px;font-weight:600;margin-bottom:12px}
+  .perguntas ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+  .perguntas li{font-size:14px;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.18);color:var(--gelo)}
+  .agente{background:var(--preto-2);border:1px solid var(--borda-escura);border-radius:22px;box-shadow:var(--sombra);overflow:hidden}
+  .agente-top{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--borda-escura)}
+  .agente-top .ico{width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+  .agente-top .ico svg{width:20px;height:20px}
+  .agente-top b{font-size:15px}
+  .agente-top small{display:block;font-size:12px;color:var(--texto-escuro-sec)}
+  .conectado{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#5fd38d;background:rgba(95,211,141,.1);padding:5px 10px;border-radius:999px;white-space:nowrap}
+  .conectado i{width:7px;height:7px;border-radius:50%;background:#5fd38d}
+  .agente-corpo{padding:20px;display:flex;flex-direction:column;gap:12px}
+  .fala{padding:12px 15px;border-radius:14px;font-size:14.5px;line-height:1.5;max-width:90%}
+  .fala.gestor{align-self:flex-end;background:var(--cinza);border-top-right-radius:4px}
+  .consulta{align-self:flex-start;display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--texto-escuro-sec);background:rgba(255,66,7,.08);border:1px solid rgba(255,66,7,.3);padding:6px 12px;border-radius:999px}
+  .consulta svg{width:14px;height:14px;color:var(--laranja);flex:none}
+  .fala.agente-resp{align-self:flex-start;background:rgba(255,255,255,.04);border:1px solid var(--borda-escura);border-top-left-radius:4px}
+  .fala.agente-resp ul{margin:10px 0;padding-left:18px;display:grid;gap:4px}
+  .fala.agente-resp li::marker{color:var(--laranja)}
+  .fala .sugestao{padding-top:10px;border-top:1px dashed var(--borda-escura)}
+  .fala .sugestao b{color:var(--laranja)}
+
   /* Como funciona */
   .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:p}
   .passo{position:relative;padding:32px;border-radius:var(--raio);background:var(--branco);border:1px solid var(--borda-clara)}
@@ -248,6 +285,7 @@
     .c-kan{grid-column:span 2}
     .numeros .container{grid-template-columns:repeat(2,1fr)}
     .fi-grade{grid-template-columns:1fr}
+    .agente-grade{grid-template-columns:1fr}
     .simula{margin:0 auto}
     .bancos ul{grid-template-columns:repeat(4,1fr)}
   }
@@ -259,6 +297,7 @@
     section.bloco{padding:80px 0}
     .perfis,.passos{grid-template-columns:1fr}
     .bancos ul{grid-template-columns:repeat(3,1fr)}
+    .duas-ias{grid-template-columns:1fr}
     .bento{grid-template-columns:1fr}
     .c-ia,.c-rel,.c-rod,.c-est,.c-wpp,.c-kan{grid-column:span 1}
     .final{padding:80px 0 120px}
@@ -269,6 +308,10 @@
   @media (max-width:420px){
     .numeros .container{grid-template-columns:1fr}
     .hero-ctas .btn{width:100%}
+    .agente-top{flex-wrap:wrap}
+    .conectado{margin-left:50px}
+    .agente-corpo{padding:16px}
+    .fala{max-width:100%}
     .painel{padding:16px}
     .painel-kpis b{font-size:18px}
     .painel-kpis div{padding:10px 8px}
