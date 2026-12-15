@@ -49,13 +49,13 @@ export default function Hero() {
       <div className="padrao" aria-hidden="true"></div>
       <div className="container">
         <div>
-          <span className="rotulo">CRM com IA para lojas de seminovos</span>
+          <span className="rotulo">Gestão e performance comercial para seminovos</span>
           <h1>
-            A <span className="kw">solução comercial</span> que a sua loja precisa
+            Mais controle no comercial. <span className="kw">Mais carro vendido.</span>
           </h1>
           <p className="lead">
-            A Aucta responde o cliente no WhatsApp na hora, entrega o lead qualificado pro vendedor certo e
-            mostra pra você tudo o que aconteceu na loja.
+            A Aucta organiza o comercial da sua loja: atende o cliente na hora, distribui os leads entre os
+            vendedores e mostra todo dia quem vende, quanto vende e onde a loja está perdendo venda.
           </p>
           <div className="hero-ctas">
             <a className="btn btn-primario" href={WHATSAPP_DEMO} target="_blank" rel="noopener">
