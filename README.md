@@ -35,3 +35,11 @@ O site pronto fica na pasta `dist/`. Na hospedagem (Vercel, Netlify, Hostinger e
   - `Contato.jsx`: chamada final, rodapé e botão flutuante do celular
   - `Icons.jsx`: os ícones do site
 - `src/index.css`: cores e estilos. O laranja da marca é `--laranja: #FF4207`.
+
+## Publicar no Easypanel
+
+O projeto tem um `Dockerfile`: ele gera o site e serve a pasta `dist` com nginx na porta 80.
+
+- Fonte: Git, repositório `https://github.com/FelippeChiminelli/site_aucta.git`, branch `main`, caminho `/`
+- Build: Dockerfile (arquivo `Dockerfile`)
+- Domínio: porta `80`
