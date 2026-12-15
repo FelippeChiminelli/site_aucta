@@ -17,7 +17,7 @@ export function ChamadaFinal() {
           <h2 id="final-titulo">Pare de perder cliente por demora no WhatsApp</h2>
           <p>Chama a gente e veja em poucos minutos como a Aucta funcionaria na sua loja.</p>
           <div className="final-acoes">
-            <a className="btn btn-escuro" href={WHATSAPP_DEMO} target="_blank" rel="noopener">
+            <a className="btn btn-wpp" href={WHATSAPP_DEMO} target="_blank" rel="noopener">
               <Icon nome="i-wpp" />
               Quero ver a Aucta na minha loja
             </a>
@@ -48,7 +48,7 @@ export function Rodape() {
 export function BotaoFlutuante({ oculto }) {
   return (
     <a
-      className={`btn btn-primario flutuante${oculto ? " oculto" : ""}`}
+      className={`btn btn-wpp flutuante${oculto ? " oculto" : ""}`}
       href={WHATSAPP_DEMO}
       target="_blank"
       rel="noopener"
@@ -56,6 +56,15 @@ export function BotaoFlutuante({ oculto }) {
     >
       <Icon nome="i-wpp" />
       Agendar demonstração
+    </a>
+  );
+}
+
+// Botão redondo do WhatsApp no canto da tela (só no computador; no celular fica o botão de baixo).
+export function WhatsAppFlutuante() {
+  return (
+    <a className="wpp-flutuante" href={WHATSAPP_DEMO} target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+      <Icon nome="i-wpp" />
     </a>
   );
 }

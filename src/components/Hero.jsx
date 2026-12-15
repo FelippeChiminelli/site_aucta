@@ -84,7 +84,7 @@ export default function Hero() {
             vendedores e mostra todo dia quem vende, quanto vende e onde a loja está perdendo venda.
           </p>
           <div className="hero-ctas">
-            <a className="btn btn-primario" href={WHATSAPP_DEMO} target="_blank" rel="noopener">
+            <a className="btn btn-wpp" href={WHATSAPP_DEMO} target="_blank" rel="noopener">
               <Icon nome="i-wpp" />
               Agendar demonstração
             </a>

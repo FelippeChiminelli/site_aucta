@@ -8,7 +8,7 @@ import Recursos from "./components/Recursos.jsx";
 import Financiamento from "./components/Financiamento.jsx";
 import AgenteIA from "./components/AgenteIA.jsx";
 import { ComoFunciona, Numeros } from "./components/ComoFunciona.jsx";
-import { ChamadaFinal, Rodape, BotaoFlutuante } from "./components/Contato.jsx";
+import { ChamadaFinal, Rodape, BotaoFlutuante, WhatsAppFlutuante } from "./components/Contato.jsx";
 
 // Faz os blocos com a classe .revela aparecerem ao rolar a página.
 function useRevelarAoRolar() {
@@ -72,6 +72,7 @@ export default function App() {
       </main>
       <Rodape />
       <BotaoFlutuante oculto={contatoVisivel} />
+      <WhatsAppFlutuante />
     </>
   );
 }

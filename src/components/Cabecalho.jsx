@@ -78,7 +78,7 @@ export default function Cabecalho() {
           </ul>
         </nav>
         <div className="nav-acoes">
-          <a className="btn btn-primario" href={WHATSAPP_DEMO} target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+          <a className="btn btn-wpp" href={WHATSAPP_DEMO} target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
             <Icon nome="i-wpp" />
             <span>Falar no WhatsApp</span>
           </a>
