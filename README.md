@@ -43,3 +43,11 @@ O projeto tem um `Dockerfile`: ele gera o site e serve a pasta `dist` com nginx 
 - Fonte: Git, repositório `https://github.com/FelippeChiminelli/site_aucta.git`, branch `main`, caminho `/`
 - Build: Dockerfile (arquivo `Dockerfile`)
 - Domínio: porta `80`
+
+## Google (SEO)
+
+- Domínio oficial: https://auctatech.com.br/
+- `public/robots.txt` e `public/sitemap.xml`: arquivos que o Google lê. Ao mudar o conteúdo do site, atualize a data em `<lastmod>` no sitemap.
+- `index.html`: título, descrição, endereço canônico, tags de compartilhamento e os dados da empresa (bloco `application/ld+json`).
+- `public/og-image.png`: imagem que aparece ao compartilhar o link (1200×630).
+- O `npm run build` gera o site com o conteúdo já escrito no HTML (`src/entry-server.jsx` + `prerender.js`), para o Google ler sem depender de JavaScript.
