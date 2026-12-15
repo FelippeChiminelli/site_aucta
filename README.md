@@ -25,8 +25,7 @@ O site pronto fica na pasta `dist/`. Na hospedagem (Vercel, Netlify, Hostinger e
 - `src/dados.js`: textos, lista de lojas clientes, bancos do módulo F&I, números e o WhatsApp.
 - `src/components/`: uma parte do site por arquivo:
   - `Cabecalho.jsx`: menu do topo
-  - `Hero.jsx`: abertura, com o exemplo de conversa no WhatsApp
-  - `FotosCarro.jsx`: as miniaturas das fotos do carro que aparecem na conversa
+  - `Hero.jsx`: abertura, com o painel comercial de exemplo (os números ficam em `painelExemplo`, no `dados.js`)
   - `Clientes.jsx`: faixa com as lojas clientes
   - `ParaQuem.jsx`: dono, gerente e vendedor
   - `Recursos.jsx`: o que a Aucta faz

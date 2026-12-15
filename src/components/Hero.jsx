@@ -1,43 +1,69 @@
 import { Icon } from "./Icons.jsx";
-import FotosCarro from "./FotosCarro.jsx";
-import { destaquesHero, WHATSAPP_DEMO } from "../dados.js";
+import { destaquesHero, painelExemplo, WHATSAPP_DEMO } from "../dados.js";
 
-function ConversaExemplo() {
+function PainelComercial() {
+  const { mes, kpis, meta, vendedores, alerta, aviso } = painelExemplo;
+  const maiorVenda = Math.max(...vendedores.map((v) => v.vendas));
+  const vendidos = vendedores.reduce((soma, v) => soma + v.vendas, 0);
+  const pctMeta = Math.round((vendidos / meta) * 100);
+
   return (
-    <div
-      className="chat"
-      role="img"
-      aria-label="Exemplo de conversa: às 23h12 um cliente pergunta pelo Corolla 2021, a IA da loja responde com fotos, pergunta sobre troca e agenda um test-drive para o vendedor Carlos."
-    >
-      <div className="chat-top">
-        <div className="avatar" aria-hidden="true">RS</div>
-        <div>
-          <b style={{ fontSize: 15 }}>Rafael S.</b>
-          <small>Lead · Instagram</small>
+    <div className="hero-visual">
+      <div
+        className="painel"
+        role="img"
+        aria-label={`Exemplo ilustrativo do painel comercial da Aucta: ${kpis.map((k) => `${k.rotulo} ${k.valor}`).join(", ")}; ${vendidos} de ${meta} carros da meta do mês; ranking de vendedores ${vendedores.map((v) => `${v.nome} com ${v.vendas} vendas`).join(", ")}; alerta: ${alerta}.`}
+      >
+        <div className="painel-top">
+          <div>
+            <b>Painel comercial</b>
+            <small>{mes} · Exemplo ilustrativo</small>
+          </div>
+          <span className="ao-vivo"><i></i>Ao vivo</span>
         </div>
-        <span className="hora"><i></i>23:12</span>
+
+        <div className="painel-kpis">
+          {kpis.map((k) => (
+            <div key={k.rotulo}>
+              <small>{k.rotulo}</small>
+              <b>{k.valor}</b>
+              <em>{k.variacao}</em>
+            </div>
+          ))}
+        </div>
+
+        <div className="painel-meta">
+          <div><span>Meta do mês</span><b>{vendidos} de {meta} carros</b></div>
+          <div className="barra"><i style={{ width: `${pctMeta}%` }}></i></div>
+        </div>
+
+        <div className="painel-ranking">
+          <small>Quem está vendendo</small>
+          {vendedores.map((v, i) => (
+            <div className="linha" key={v.nome}>
+              <span className="pos">{i + 1}</span>
+              <span className="nome">{v.nome}</span>
+              <span className="trilho"><i style={{ width: `${(v.vendas / maiorVenda) * 100}%` }}></i></span>
+              <b>{v.vendas}</b>
+            </div>
+          ))}
+        </div>
+
+        <div className="painel-alerta">
+          <Icon nome="i-bell" />
+          <div>
+            <b>Onde a loja está perdendo venda</b>
+            <span>{alerta}</span>
+          </div>
+        </div>
       </div>
-      <div className="chat-body">
-        <div className="msg cliente">
-          Boa noite! O Corolla 2021 ainda tá disponível?<small>23:12</small>
+
+      <div className="aviso-ia" aria-hidden="true">
+        <span className="ico"><Icon nome="i-wpp" /></span>
+        <div>
+          <b>{aviso.titulo}</b>
+          <small>{aviso.texto}</small>
         </div>
-        <div className="msg ia">
-          <span className="tag">IA da loja</span>
-          Boa noite, Rafael! Tá sim 🙂 Te mandei as fotos. Você tem carro pra dar na troca?
-          <FotosCarro />
-          <small>23:12</small>
-        </div>
-        <div className="msg cliente">
-          Tenho um Onix 2018. Dá pra ver amanhã?<small>23:14</small>
-        </div>
-        <div className="msg ia">
-          <span className="tag">IA da loja</span>
-          Dá sim! Deixei seu test-drive marcado pra amanhã às 10h com o Carlos.<small>23:14</small>
-        </div>
-        <span className="repasse">
-          <Icon nome="i-check" />
-          Lead qualificado e repassado ao Carlos
-        </span>
       </div>
     </div>
   );
@@ -76,7 +102,7 @@ export default function Hero() {
             ))}
           </div>
         </div>
-        <ConversaExemplo />
+        <PainelComercial />
       </div>
     </section>
   );

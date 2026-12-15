@@ -31,6 +31,24 @@ export const destaquesHero = [
   { valor: "0", texto: "lead esquecido no celular" },
 ];
 
+// Painel do topo do site (exemplo ilustrativo, números fictícios)
+export const painelExemplo = {
+  mes: "Dezembro",
+  kpis: [
+    { rotulo: "Leads no mês", valor: "128", variacao: "+18%" },
+    { rotulo: "Resposta média", valor: "2 min", variacao: "24h por dia" },
+    { rotulo: "Conversão", valor: "24%", variacao: "+5 pts" },
+  ],
+  meta: 40,
+  vendedores: [
+    { nome: "Carlos", vendas: 12 },
+    { nome: "Ana", vendas: 10 },
+    { nome: "Diego", vendas: 9 },
+  ],
+  alerta: "6 leads sem resposta há mais de 24h",
+  aviso: { titulo: "IA atendeu um lead às 23:12", texto: "Test-drive marcado com o Carlos" },
+};
+
 export const perfis = [
   {
     icone: "i-loja",
