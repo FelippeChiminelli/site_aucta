@@ -1,0 +1,91 @@
+// Textos e listas do site. Para mudar conteúdo, normalmente basta editar aqui.
+
+export const WHATSAPP_NUMERO = "5547999182215";
+export const WHATSAPP_EXIBICAO = "(47) 99918-2215";
+export const INSTAGRAM_URL = "https://www.instagram.com/aucta_/";
+
+const mensagem = "Oi! Quero ver uma demonstração do Aucta CRM para a minha loja.";
+export const WHATSAPP_DEMO = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensagem)}`;
+export const WHATSAPP_SIMPLES = `https://wa.me/${WHATSAPP_NUMERO}`;
+
+export const linksMenu = [
+  { href: "#para-quem", texto: "Para quem é" },
+  { href: "#recursos", texto: "O que faz" },
+  { href: "#fi", texto: "F&I" },
+  { href: "#como-funciona", texto: "Como funciona" },
+  { href: "#clientes", texto: "Clientes" },
+];
+
+// Lojas clientes (dos posts @aucta_ "Quem vende mais já usa o Aucta CRM")
+export const lojas = [
+  "Cayman Multimarcas", "Compra Certa", "Felippi Automóveis", "Birauto", "Flabicar",
+  "Kairós Automóveis", "Ajorveu", "União Veículos", "Cris Multimarcas", "Stop Carros",
+  "JGL Automóveis", "Mellos Automóveis", "Fastcarville", "LA Autos", "A3 Multimarcas",
+  "Automadrid", "Ricardo Automóveis", "DX Cars", "Carville", "Confiança Seminovos",
+  "Active Motors", "Léo Car", "Carro na Mão", "Montoya",
+];
+
+export const destaquesHero = [
+  { valor: "24h", texto: "atendimento no WhatsApp" },
+  { valor: "8h", texto: "relatório da loja todo dia" },
+  { valor: "0", texto: "lead esquecido no celular" },
+];
+
+export const perfis = [
+  {
+    icone: "i-loja",
+    titulo: "Dono da loja",
+    dor: "Não sabe quantos clientes chegaram ontem, nem qual anúncio trouxe venda.",
+    ganho: "Recebe a loja inteira numa mensagem, todo dia às 8h.",
+  },
+  {
+    icone: "i-chart",
+    titulo: "Gerente",
+    dor: "Gasta o dia cobrando vendedor e apartando briga por cliente.",
+    ganho: "Rodízio automático e o tempo de resposta de cada vendedor.",
+  },
+  {
+    icone: "i-users",
+    titulo: "Vendedor",
+    dor: "Perde cliente entre caderno, planilha e mil conversas no celular.",
+    ganho: "Recebe o cliente já qualificado e acompanha tudo no Kanban.",
+  },
+];
+
+export const habilidadesIA = [
+  "Responde na hora, de dia e de madrugada",
+  "Entende áudio e manda as fotos do carro",
+  "Pergunta entrada, troca e prazo antes do repasse",
+  "Chama de volta o cliente que sumiu",
+];
+
+export const passos = [
+  { titulo: "Conversa no WhatsApp", texto: "Você chama a gente e mostramos o sistema funcionando com o jeito da sua loja." },
+  { titulo: "A gente configura", texto: "Conectamos seus WhatsApps, portais e estoque, e ensinamos a IA sobre a sua loja." },
+  { titulo: "Seu time vende mais", texto: "Nenhum cliente sem resposta, leads divididos certinho e os números na sua mão." },
+];
+
+export const numeros = [
+  { valor: "199 mil", texto: "leads gerenciados" },
+  { valor: "278 mil", texto: "mensagens de WhatsApp no CRM" },
+  { valor: "121 mil", texto: "leads distribuídos automaticamente" },
+  { valor: "43 mil", texto: "conversas acompanhadas pela IA" },
+];
+
+export const beneficiosDemo = [
+  "Veja a IA atendendo um cliente de verdade",
+  "Entenda o rodízio e o relatório das 8h",
+  "Tire suas dúvidas com quem entende de loja",
+];
+
+// Módulo F&I: bancos e financeiras disponíveis na simulação dentro do CRM
+export const bancos = [
+  "BBC", "Bradesco", "BV", "C6 Bank", "Carbank", "Creditas",
+  "Daycoval", "Itaú", "Omni", "Pan", "Safra", "Santander",
+];
+
+export const beneficiosFI = [
+  { destaque: "12 bancos e financeiras", texto: "numa tela só." },
+  { destaque: "Sem trocar de sistema:", texto: "a simulação fica no CRM, junto do cliente." },
+  { destaque: "Condição na hora:", texto: "o vendedor responde ainda na conversa." },
+];

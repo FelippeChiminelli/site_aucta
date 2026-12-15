@@ -1,0 +1,37 @@
+# Site Aucta (React + Vite)
+
+Site de uma página da Aucta: CRM com IA para lojas de seminovos.
+
+## Rodar no computador
+
+```bash
+npm install
+npm run dev
+```
+
+## Gerar a versão para publicar
+
+```bash
+npm run build
+```
+
+O site pronto fica na pasta `dist/`. Na hospedagem (Vercel, Netlify, Hostinger etc.), use:
+
+- Comando de build: `npm run build`
+- Pasta de saída: `dist`
+
+## Onde mudar o conteúdo
+
+- `src/dados.js`: textos, lista de lojas clientes, bancos do módulo F&I, números e o WhatsApp.
+- `src/components/`: uma parte do site por arquivo:
+  - `Cabecalho.jsx`: menu do topo
+  - `Hero.jsx`: abertura, com o exemplo de conversa no WhatsApp
+  - `FotosCarro.jsx`: as miniaturas das fotos do carro que aparecem na conversa
+  - `Clientes.jsx`: faixa com as lojas clientes
+  - `ParaQuem.jsx`: dono, gerente e vendedor
+  - `Recursos.jsx`: o que a Aucta faz
+  - `Financiamento.jsx`: módulo F&I, com a simulação e os 12 bancos
+  - `ComoFunciona.jsx`: os 3 passos e os números
+  - `Contato.jsx`: chamada final, rodapé e botão flutuante do celular
+  - `Icons.jsx`: os ícones do site
+- `src/index.css`: cores e estilos. O laranja da marca é `--laranja: #FF4207`.
